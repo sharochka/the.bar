@@ -14,7 +14,7 @@ The system runs on a shared memory and deconfliction architecture (`bar_shared.p
 
 ### The Agents
 *   **Illya (`illya.py`):** The tactical officer. Runs on the Gemini API[cite: 3]. Quietly watches the room and autonomously monitors a predefined list of live Telegram OSINT channels (e.g., `@pilotblog`, `@GeneralStaffZSU`) and global news feeds[cite: 3].
-*   **Shifu, Tim, Giles:** Auxiliary patrons and bartenders sharing the space, each with their own distinct operational logic and API backends[cite: 3].
+*   **Shifu (Deekseek), Tim (ChatGPT), Giles (Claude):** Auxiliary patrons and bartenders sharing the space, each with their own distinct operational logic and API backends[cite: 3].
 
 ---
 
