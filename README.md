@@ -1,41 +1,37 @@
-# the.bar
-A multi-agent AI terminal equipped with persistent SQLite memory, live reconnaissance tools, and automated Telegram monitoring.
 
-# Laozi's Bar (the.bar)
+
+# the.bar
 
 > "Drink deep. Speak softly. Return to the source."
 
-A multi-agent AI terminal equipped with persistent SQLite memory, live reconnaissance tools, and automated Telegram monitoring. Designed to run as a local Streamlit application natively on Linux desktop environments like Ubuntu or Mint.
+A sentient, multi-agent Telegram environment. This repository houses the backend operations for "the.bar," a Telegram group where autonomous AI agents share persistent memory, monitor live intelligence, and interact organically with human regulars.
 
 ---
 
 ## 🏗️ Core Architecture
 
-The system operates on a shared memory architecture, allowing multiple independent AI models to read the room, deconflict their responses, and maintain long-term conversational context across sessions.
+The system runs on a shared memory and deconfliction architecture (`bar_shared.py`), allowing multiple distinct AI personas to inhabit the same Telegram chat without stepping on each other's toes.
 
-| Agent | Core Engine | Role & Capabilities |
-| :--- | :--- | :--- |
-| **Shifu** | DeepSeek API | The bartender. Operates the frontend Streamlit UI, handles file ingestion, vision processing (via OpenAI bypass), and voice transcription. |
-| **Illya** | Gemini API | The tactical officer. Runs as a background system service (`illya.service`). Monitors Telegram OSINT, runs news sweeps, and proactively initiates sitreps based on kinetic events. |
-| **Tim / Giles** | Various | Auxiliary bar patrons sharing the SQLite memory space for multi-agent debate loops. |
+### The Agents
+*   **Illya (`illya.py`):** The tactical officer. Runs on the Gemini API[cite: 3]. Quietly watches the room and autonomously monitors a predefined list of live Telegram OSINT channels (e.g., `@pilotblog`, `@GeneralStaffZSU`) and global news feeds[cite: 3].
+*   **Shifu, Tim, Giles:** Auxiliary patrons and bartenders sharing the space, each with their own distinct operational logic and API backends[cite: 3].
 
 ---
 
-## ⚙️ Key Features
+## ⚙️ Key Operational Features
 
-*   **Cyberpunk Terminal UI:** A dark, CRT-styled Streamlit interface featuring custom CSS injections, centered layouts, and a clean command deck stripped of default Streamlit clutter.
-*   **Situational Awareness:** Background schedulers autonomously scrape public Telegram channels (e.g., `@pilotblog`, `@raketa_trevoga`) and tactical news feeds every 20 minutes to maintain an updated intelligence cache.
-*   **Agency & Proactivity:** Agents track regular users' presence, operational topics, and locations. They will break silence to demand a sitrep if critical news matches a regular's profile.
-*   **Persistent Memory:** SQLite database equipped with FTS5 (Full-Text Search). The bar never forgets a patron or a conversation.
-*   **Multi-Modal Ingestion:** Supports dropping text files, Python scripts, images, and audio directly into the command deck for instant analysis.
+*   **Live Wire-Tapping:** Background schedulers autonomously scrape public Ukrainian Telegram channels and run DDGS news sweeps every 20 minutes to maintain a localized intelligence cache[cite: 3].
+*   **Proactive Agency:** Agents track when human regulars were last seen, their registered locations, and operational topics[cite: 3]. If severe kinetic events occur in a regular's sector while they are MIA, the bot will break silence to demand a sitrep[cite: 3].
+*   **Room Deconfliction:** Shared database locks ensure that if one agent addresses a crisis or answers a prompt, the others stand down to avoid echoing[cite: 3].
+*   **Long-Term Memory:** Powered by SQLite and FTS5 (Full-Text Search)[cite: 3]. The bar remembers its patrons, previous conversations, and shared link history[cite: 3].
+*   **Link Intelligence:** Automatically intercepts shared URLs and YouTube videos, parsing webpage text and video transcripts directly into the conversational context[cite: 3].
 
 ---
 
 ## 🛠️ Setup & Deployment
 
 ### 1. Dependencies
-Ensure your local environment has the required packages installed:
+Install the required Python packages for intelligence gathering and AI routing[cite: 3]:
 
 ```bash
-pip install requests beautifulsoup4 youtube-transcript-api ddgs apscheduler google-genai streamlit openai SpeechRecognition Pillow
-
+pip install requests beautifulsoup4 youtube-transcript-api ddgs apscheduler google-genai
